@@ -234,7 +234,7 @@ footer {
 
     /* CARRUSEL DE FOTOS */
     .carousel {
-        height: 600px; /* Reducir la altura del carrusel para móviles */
+        height: 1000px; /* Reducir la altura del carrusel para móviles */
     }
     
     /* VIDEO */
@@ -256,4 +256,5 @@ footer {
     footer {
         padding: 15px;
     }
+
 }
